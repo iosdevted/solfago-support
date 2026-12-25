@@ -1,17 +1,13 @@
 <svg width="1024" height="1024" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f1f3"/></linearGradient>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="1.6" stdDeviation="1.6" flood-color="#000" flood-opacity=".22"/></filter>
-  </defs>
-  <rect width="100" height="100" fill="url(#background)"/>
-  <path d="M33.5 0V100M56.5 0V100M79.5 0V100" stroke="#cfcfd5" stroke-width="1.8"/>
-  <g filter="url(#shadow)">
-    <g transform="translate(5.5 1.5)" fill="#161616">
-      <path d="M24 27L78 13V29L24 43Z" stroke="#161616" stroke-width="3" stroke-linejoin="round"/>
-      <rect x="22.5" y="28" width="12" height="44.2"/>
-      <ellipse cx="20.79" cy="74" rx="14" ry="10.6" transform="rotate(-18 20.79 74)"/>
-      <rect x="67.5" y="15" width="12" height="47.2"/>
-      <ellipse cx="65.79" cy="64" rx="14" ry="10.6" transform="rotate(-18 65.79 64)"/>
-    </g>
+  <rect width="100" height="100" fill="#ffffff"/>
+  <path d="M19 69V29C19 18.5 25 13 33 13C43.5 13 47.5 21 51.5 29.5C55 37 61 39.6 68 42C76.5 45 81 50 81 58.5V69Z" fill="#3f6b4f"/>
+  <g fill="#3f6b4f">
+    <rect x="19.00" y="71.4" width="8.36" height="15.6" rx="1.3"/>
+    <rect x="28.36" y="71.4" width="7.86" height="15.6" rx="1.3"/>
+    <rect x="37.21" y="71.4" width="7.86" height="15.6" rx="1.3"/>
+    <rect x="46.07" y="71.4" width="7.86" height="15.6" rx="1.3"/>
+    <rect x="54.93" y="71.4" width="7.86" height="15.6" rx="1.3" fill="#dda63a"/>
+    <rect x="63.79" y="71.4" width="7.86" height="15.6" rx="1.3"/>
+    <rect x="72.64" y="71.4" width="8.36" height="15.6" rx="1.3"/>
   </g>
 </svg>
