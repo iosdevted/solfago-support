@@ -2,58 +2,79 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solfago Support</title>
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<style>
-:root { color-scheme: light dark; --bg: #fff; --text: #1d1d1f; --muted: #66666b; --line: #dcdce0; --accent: #3f6b4f; }
-@media (prefers-color-scheme: dark) { :root { --bg: #111112; --text: #f2f2f4; --muted: #a0a0a6; --line: #38383b; --accent: #8fc4a2; } }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, system-ui, "Apple SD Gothic Neo", sans-serif; overflow-wrap: break-word; }
-:lang(ko) { word-break: keep-all; }
-header, main { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
-header { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding-top: 1.25rem; padding-bottom: 1.25rem; font-size: 1rem; }
-header strong { margin-right: auto; }
-main { padding-bottom: 4rem; }
-h1 { font-size: 2rem; line-height: 1.2; margin: 1.5rem 0 1rem; }
-h2 { font-size: 1.375rem; line-height: 1.3; margin: 2.5rem 0 .5rem; }
-h3 { font-size: 1.0625rem; margin: 1.5rem 0 .25rem; }
-p, ul { margin: 0 0 1rem; }
-ul { padding-left: 1.25rem; }
-a { color: var(--accent); }
-header a { text-decoration: none; }
-header a[aria-current] { color: var(--text); }
-mark { padding: 0 .2em; }
-.table { overflow-x: auto; margin: 0 0 1rem; }
-table { border-collapse: collapse; min-width: 38rem; font-size: .9375rem; }
-th, td { border-bottom: 1px solid var(--line); padding: .5rem .75rem .5rem 0; text-align: left; vertical-align: top; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solfago: learn to read music by playing it</title>
+<meta name="description" content="An iPhone app for adult beginners. Learn a few notes, then play them in a real song.">
+<meta name="theme-color" content="#cfd9bb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141a0e" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://iosdevted.github.io/solfago-support/">
+<link rel="alternate" hreflang="en" href="https://iosdevted.github.io/solfago-support/">
+<link rel="alternate" hreflang="ko" href="https://iosdevted.github.io/solfago-support/ko/">
+<link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+<link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Solfago">
+<meta property="og:title" content="Solfago: learn to read music by playing it">
+<meta property="og:description" content="An iPhone app for adult beginners. Learn a few notes, then play them in a real song.">
+<meta property="og:url" content="https://iosdevted.github.io/solfago-support/">
+<meta property="og:image" content="https://iosdevted.github.io/solfago-support/images/en/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-<strong>Solfago</strong>
-<a href="./" aria-current="page">Support</a>
+<div class="sky">
+<header class="wrap bar">
+<a class="brand" href="./"><picture><source srcset="icon-dark.svg" media="(prefers-color-scheme: dark)"><img class="app-icon" src="icon.svg" width="40" height="40" alt=""></picture>Solfago</a>
+<a href="support/">Support</a>
 <a href="privacy/">Privacy Policy</a>
 <a href="ko/" lang="ko" hreflang="ko">한국어</a>
 </header>
+</div>
 <main>
-<h1>Solfago Support</h1>
-<p>Questions, problems or ideas? Write to us at <a href="mailto:solfago.support@gmail.com">solfago.support@gmail.com</a>. You can write in English or Korean.</p>
-<p>It helps to include your iPhone model, iOS version and app version. In the app, <strong>Settings › Help &amp; Feedback</strong> opens an email with the versions filled in.</p>
-<h2>Common questions</h2>
-<h3>How do I cancel my subscription?</h3>
-<p>Open <strong>Settings › Manage Subscription</strong> in Solfago, or your subscriptions in the App Store. Deleting the app does not cancel a subscription. Your progress is kept after the subscription ends.</p>
-<h3>I subscribed, but lessons are still locked</h3>
-<p>Check that you are signed in with the Apple Account you subscribed with, then tap <strong>Settings › Restore Purchases</strong>.</p>
-<h3>How do I get a refund?</h3>
-<p>Apple handles all payments and refunds. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-<h3>My progress is not on my other iPhone</h3>
-<p>Both devices need to be signed in to the same Apple Account, with iCloud turned on and <strong>iCloud sync</strong> turned on in Solfago's Settings. Syncing needs an internet connection and can take a little while.</p>
-<h3>How do I start over?</h3>
-<p>Use <strong>Settings › Reset Progress</strong>. With iCloud sync on, it erases your progress on all your devices. This cannot be undone.</p>
-<h2>Developer</h2>
-<p>Sunggweon Hyeong, France<br>
-<a href="mailto:solfago.support@gmail.com">solfago.support@gmail.com</a></p>
+<section class="hero top">
+<div class="wrap"><div class="intro">
+<h1>Learn to read music by playing it</h1>
+<p>Go from your first note to real songs. The keyboard is on your screen, so you can start without a piano.</p>
+<div class="actions"><a class="button" href="#screens">See the app</a><span class="soon">Coming soon to the App Store</span></div>
+</div></div>
+<svg class="staff" viewBox="0 0 760 150" role="img" aria-label="The first two bars of Ode to Joy on a staff"><path d="M0 40H760M0 58H760M0 76H760M0 94H760M0 112H760" stroke="var(--staff)" stroke-width="2"/><path d="M358 39V113" stroke="var(--staff)" stroke-width="4"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(48 112) scale(18)" fill="var(--note-e)"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(130 112) scale(18)" fill="var(--note-e)"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(212 103) scale(18)" fill="var(--note-f)"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(294 94) scale(18)" fill="var(--note-g)"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(406 94) scale(18)" fill="var(--note-g)"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(488 103) scale(18)" fill="var(--note-f)"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(570 112) scale(18)" fill="var(--note-e)"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(652 121) scale(18)" fill="var(--note-d)"/></svg>
+<div class="land"><svg class="hills" viewBox="0 0 1600 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300V120C110 120 150 40 270 40C400 40 440 150 580 150C720 150 760 60 900 60C1040 60 1080 140 1220 140C1360 140 1400 80 1600 80V300Z" fill="var(--hill-1)"/><path d="M0 300V190C160 190 200 110 360 110C520 110 550 205 720 205C890 205 930 125 1090 125C1250 125 1300 195 1600 195V300Z" fill="var(--hill-2)"/><path d="M0 300V235C100 235 140 255 240 255C400 255 440 205 600 205C760 205 800 258 940 258C1090 258 1130 215 1280 215C1420 215 1460 245 1600 245V300Z" fill="var(--hill-3)"/></svg><svg class="keys" viewBox="0 0 2750 120" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><rect width="2750" height="160" fill="var(--key-gap)"/><g id="octave"><g fill="var(--key)"><rect x="0" y="4" width="46" height="150" rx="6"/><rect x="48" y="4" width="46" height="150" rx="6"/><rect x="96" y="4" width="46" height="150" rx="6"/><rect x="148" y="4" width="46" height="150" rx="6"/><rect x="196" y="4" width="46" height="150" rx="6"/><rect x="244" y="4" width="46" height="150" rx="6"/><rect x="292" y="4" width="46" height="150" rx="6"/></g><rect x="32" y="-6" width="30" height="74" rx="5" opacity=".1"/><rect x="80" y="-6" width="30" height="74" rx="5" opacity=".1"/><rect x="180" y="-6" width="30" height="74" rx="5" opacity=".1"/><rect x="228" y="-6" width="30" height="74" rx="5" opacity=".1"/><rect x="276" y="-6" width="30" height="74" rx="5" opacity=".1"/><rect x="32" y="-6" width="30" height="66" rx="5" fill="var(--black-key)"/><rect x="80" y="-6" width="30" height="66" rx="5" fill="var(--black-key)"/><rect x="180" y="-6" width="30" height="66" rx="5" fill="var(--black-key)"/><rect x="228" y="-6" width="30" height="66" rx="5" fill="var(--black-key)"/><rect x="276" y="-6" width="30" height="66" rx="5" fill="var(--black-key)"/><rect x="32" y="-6" width="30" height="56" rx="5" fill="var(--black-key-top)"/><rect x="80" y="-6" width="30" height="56" rx="5" fill="var(--black-key-top)"/><rect x="180" y="-6" width="30" height="56" rx="5" fill="var(--black-key-top)"/><rect x="228" y="-6" width="30" height="56" rx="5" fill="var(--black-key-top)"/><rect x="276" y="-6" width="30" height="56" rx="5" fill="var(--black-key-top)"/></g><use href="#octave" x="344"/><use href="#octave" x="688"/><use href="#octave" x="1032"/><use href="#octave" x="1376"/><use href="#octave" x="1720"/><use href="#octave" x="2064"/><use href="#octave" x="2408"/></svg></div>
+</section>
+<section class="wrap block">
+<h2>Read it, tap it, hear it</h2>
+<ul class="features">
+<li class="read"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M4 22H60M4 32H60M4 42H60" stroke="currentColor" stroke-width="2" opacity=".45"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(21 42) scale(9.5)" fill="currentColor"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(44 36) scale(9.5)" fill="currentColor"/></svg><h3>Reading</h3><p>Each new note appears on the staff and on the keyboard. Songs wait for you while you learn, then you perform them in time.</p><p class="count">21 parts, from middle C to key signatures</p></li>
+<li class="rhythm"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><g transform="translate(19 44) scale(10.5)" fill="currentColor"><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z"/><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(2.6)"/><path d="M0.465 -2.337C0.450 -2.625 0.435 -2.837 0.425 -3.008C0.41 -3.205 0.545 -3.185 0.65 -3.137C1.396 -3.100 2.327 -3.167 3.165 -3.19C3.328 -3.185 3.348 -2.862 3.360 -2.440C2.352 -2.382 1.396 -2.325 0.635 -2.392Z"/></g></svg><h3>Rhythm</h3><p>Listen, tap it back, and see right away how close you were.</p><p class="count">129 lessons, from quarter notes to 7/8</p></li>
+<li class="listen"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M0.445 -2.950C0.440 -3.125 0.713 -3.130 0.728 -2.950C0.772 -1.988 0.807 -0.988 0.777 -0.060C0.730 0.380 0.180 0.650 -0.230 0.617C-0.660 0.580 -0.855 0.350 -0.800 0.055C-0.712 -0.390 0.088 -0.730 0.485 -0.438C0.500 -1.200 0.485 -2.100 0.445 -2.950Z" transform="translate(19 45) scale(10.5)" fill="currentColor"/><path d="M37 24a12 12 0 0 1 0 17M45 17a22 22 0 0 1 0 31" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><h3>Listening</h3><p>Start by telling high from low, and work up to playing short tunes by ear.</p><p class="count">115 lessons</p></li>
+</ul>
+</section>
+<section class="block" id="screens">
+<h2 class="wrap">Inside the app</h2>
+<ul class="shots" tabindex="0" aria-label="Inside the app">
+<li><img src="images/en/01-read-by-playing.jpg" width="640" height="1391" loading="lazy" alt="A sight-reading lesson with colored notes on the staff and a keyboard below"></li>
+<li><img src="images/en/04-songs.jpg" width="640" height="1391" loading="lazy" alt="The Songs tab with classical pieces sorted by difficulty"></li>
+<li><img src="images/en/03-rhythm.jpg" width="640" height="1391" loading="lazy" alt="A rhythm lesson with two lines of notes and a large Tap button"></li>
+<li><img src="images/en/07-play-by-ear.jpg" width="640" height="1391" loading="lazy" alt="A listening lesson with a play button and a keyboard to answer on"></li>
+<li><img src="images/en/09-perform.jpg" width="640" height="1391" loading="lazy" alt="A performance of Canon in D, with the first note marked Perfect"></li>
+</ul>
+</section>
+<section class="wrap block free">
+<h2>20 songs are free from the start</h2>
+<p>Ode to Joy, Canon in D and 18 more, with an accompaniment that plays along. A subscription opens all 103 songs.</p>
+</section>
+<section class="wrap block help">
+<div><h2>Need a hand?</h2>
+<p>See the common questions, or write to us in English or Korean.</p></div>
+<div class="actions"><a class="button" href="./support/">Common questions</a>
+<a class="address" href="mailto:solfago.support@gmail.com"><svg class="mail" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 6 8-6"/></svg>solfago.support@gmail.com</a></div>
+</section>
 </main>
+<footer>
+<svg class="hills" viewBox="0 0 1600 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300V120C110 120 150 40 270 40C400 40 440 150 580 150C720 150 760 60 900 60C1040 60 1080 140 1220 140C1360 140 1400 80 1600 80V300Z" fill="var(--hill-1)"/><path d="M0 300V190C160 190 200 110 360 110C520 110 550 205 720 205C890 205 930 125 1090 125C1250 125 1300 195 1600 195V300Z" fill="var(--hill-2)"/><path d="M0 300V235C100 235 140 255 240 255C400 255 440 205 600 205C760 205 800 258 940 258C1090 258 1130 215 1280 215C1420 215 1460 245 1600 245V300Z" fill="var(--hill-3)"/></svg>
+<div class="ground"><div class="wrap"><span>Made by Sunggweon Hyeong in France</span><a href="support/">Support</a><a href="privacy/">Privacy Policy</a><a href="mailto:solfago.support@gmail.com">solfago.support@gmail.com</a></div></div>
+</footer>
 </body>
 </html>

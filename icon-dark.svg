@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#141a0e"/>
+<stop offset="1" stop-color="#2e3a22"/>
+</linearGradient>
+</defs>
+<rect width="100" height="100" fill="url(#s)"/>
+<circle cx="71" cy="22" r="10.5" fill="#f3ecd2"/>
+<path d="M-2 101V46C7.90 46 10.10 31 20 31C29.90 31 32.10 48 42 48C51.90 48 54.10 35 64 35C73.00 35 75.00 46 84 46C92.10 46 93.90 38 102 38V101Z" fill="#3f4f2e"/>
+<path d="M-2 101V57C10.60 57 13.40 41 26 41C36.80 41 39.20 57 50 57C61.70 57 64.30 45 76 45C87.70 45 90.30 57 102 57V101Z" fill="#627849"/>
+<path d="M-2 101V57C5.20 57 6.80 60 14 60C25.70 60 28.30 54 40 54C49.90 54 52.10 60 62 60C72.80 60 75.20 55 86 55C93.20 55 94.80 59 102 59V101Z" fill="#10150b"/>
+<rect x="-2" y="64" width="104" height="40" rx="0" fill="#4a5040"/>
+<rect x="-6" y="65.2" width="38.7" height="50" rx="3.4" fill="#cdd1c4"/>
+<rect x="34.4" y="65.2" width="31.2" height="50" rx="3.4" fill="#cdd1c4"/>
+<rect x="67.3" y="65.2" width="40" height="50" rx="3.4" fill="#cdd1c4"/>
+<rect x="22.6" y="66" width="22" height="24.5" rx="3.4" fill="#000" opacity="0.1"/>
+<rect x="22.6" y="61" width="22" height="25" rx="3.4" fill="#11140d"/>
+<rect x="22.6" y="61" width="22" height="20.6" rx="3.4" fill="#23281c"/>
+<rect x="55.4" y="66" width="22" height="24.5" rx="3.4" fill="#000" opacity="0.1"/>
+<rect x="55.4" y="61" width="22" height="25" rx="3.4" fill="#11140d"/>
+<rect x="55.4" y="61" width="22" height="20.6" rx="3.4" fill="#23281c"/>
+</svg>
